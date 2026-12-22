@@ -4,9 +4,7 @@ Numerix é um jogo de tabuleiro sobre padrões numéricos inspirado no livro *O 
 
 O jogo foi criado em 2026 em um projeto do Programa de Iniciação Científica Júnior (PIC Jr) da Fapes/Sedu, com estudantes bolsistas de uma escola pública estadual do Espírito Santo. É indicado para os Anos Finais do Ensino Fundamental, para 2 a 6 jogadores a partir de 10 anos. Cada partida cabe em uma aula de 50 minutos.
 
-Os materiais acompanham o artigo:
-
-> [AUTORES]. Numerix: um jogo educacional inspirado em *O diabo dos números*. **Revista de Investigação e Divulgação em Educação Matemática**, [em avaliação].
+Os materiais acompanham um artigo que analisa a matemática das cartas, atualmente em avaliação. A referência completa será incluída aqui após a publicação.
 
 ## Arquivos
 
@@ -32,18 +30,16 @@ A análise apresentada no artigo mostrou que 20 das 30 cartas formadas por núme
 
 ## Créditos
 
-- Coordenação: [PREENCHER]
-- Tutoria: [PREENCHER]
-- Cartas de números e de conhecimento: [PREENCHER — origem das cartas, matematicaeparatodos.com]
-- Estudantes bolsistas do PIC Jr 2026: [CONFIRMAR se os nomes podem ser publicados]
+- Coordenação: Mateus Mendes Magela (Ifes, Campus Cariacica)
+- Tutoria: Viviana Carla Lucas (Sedu-ES)
+- Cartas: Tulio Koneçny (matematicaeparatodos.com)
+- Criação e testes: cinco estudantes bolsistas do PIC Jr 2026
 - Apoio: Fapes e Sedu-ES (Edital Fapes nº 17/2025, PIC Jr 2026)
 
 ## Licença
 
-[A DEFINIR COM OS AUTORES; proposta: Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0)]
-
-Com essa licença, o material pode ser impresso, copiado, adaptado e distribuído gratuitamente, desde que sejam dados os créditos e que as adaptações usem a mesma licença. A venda é proibida.
+Licença em definição pelos autores. Este material educacional é gratuito, e a sua venda é proibida.
 
 ## Como citar
 
-[AUTORES]. **Numerix: materiais do jogo** (regras, tabuleiro e cartas). [Repositório], 2026. DOI: [a ser gerado].
+MAGELA, M. M.; KONEÇNY, T.; LUCAS, V. C. **Numerix: materiais do jogo** (regras, tabuleiro e cartas). GitHub, 2026. Disponível em: https://github.com/202024220005-dotcom/numerix.
