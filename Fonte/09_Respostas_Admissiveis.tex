@@ -1,0 +1,57 @@
+% Numerix — complemento do gabarito (compilar com: tectonic -X compile 09_Respostas_Admissiveis.tex)
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=16mm]{geometry}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{portuguese}
+\usepackage{longtable,booktabs,array,xcolor}
+\setmainfont{Avenir Next}
+\newfontfamily\titulo{Avenir Next Condensed}[UprightFont=* Heavy]
+\definecolor{cinza}{HTML}{6B6B6B}
+\pagestyle{empty}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+{\titulo\LARGE NUMERIX \textendash{} RESPOSTAS ADMISSÍVEIS}\par\vspace{2pt}
+{\large Complemento do gabarito do mediador (cartas de números 1 a 32)}\par\vspace{8pt}
+\noindent Em 20 das 30 cartas formadas por números inteiros há mais de um intruso que pode ser justificado corretamente, e em 19 há resposta válida não prevista no gabarito do manual. O quadro abaixo indica, para cada carta, o intruso previsto e outras respostas encontradas por um programa que testou as 16 sequências numéricas das cartas de conhecimento. Ele não esgota as possibilidades: uma resposta ausente deve ser examinada pelo mesmo critério \textendash{} a propriedade precisa valer para os três números e falhar no quarto \textendash{} e não descartada. A paridade continua proibida como justificativa.\par\vspace{6pt}
+\begin{longtable}{@{}r p{30mm} p{55mm} p{62mm}@{}}
+\toprule
+\textbf{Nº} & \textbf{Números} & \textbf{Intruso e resposta esperada} & \textbf{Outras respostas possíveis}\\
+\midrule
+\endhead
+1 & 2, 5, 10, 15 & 2: múltiplos de 5 & 15: Harshad \\
+2 & 19, 37, 55, 73 & 55: primos & – \\
+3 & 89, 95, 144, 233 & 95: Fibonacci & 144: resto 2 na divisão por 3 \\
+4 & 5, 14, 42, 50 & 42: soma dos algarismos 5 & 5: compostos; 14: Harshad \\
+5 & 1, 4, 5, 9 & 5: quadrados & 4: PA de razão 4 \\
+6 & 0, 15, 25, 50 & 15: múltiplos de 25 & 0: compostos \\
+7 & 1, 11, 121, 12321 & 11: quadrados & 12321: potências de 11 \\
+8 & 3, 12, 48, 100 & 100: PG de razão 4 & 3: compostos \\
+9 & 17, 300, 105, 550 & 17: múltiplos de 5 & – \\
+10 & 5, 7, 17, 65 & 65: primos & 7: resto 2 na divisão por 3 \\
+11 & 1, 2, 3, 5 & 1: primos & 2: PA de razão 2 \\
+12 & 2, 4, 6, 8 & 6: potências de 2 & 2: compostos \\
+13 & 1, 7, 10, 14 & 14: Harshad & – \\
+14 & 1, 7, 28, 31 & 28: Mersenne & – \\
+15 & 4, 7, 11, 13 & 4: primos & 11: resto 1 na divisão por 3; 13: palíndromos \\
+16 & 4, 6, 9, 11 & 11: compostos & – \\
+17 & 12, 15, 22, 27 & 22: múltiplos de 3 & 15: resto 2 na divisão por 5 \\
+18 & 22, 123, 131, 404 & 123: palíndromos & 131: compostos \\
+19 & 13, 22, 40, 53 & 53: soma dos algarismos 4 & – \\
+20 & 12, 16, 18, 21 & 16: Harshad & – \\
+21 & 6, 24, 100, 120 & 100: fatoriais & 6: múltiplos de 4 \\
+22 & 4, 10, 14, 16 & 14: PA de razão 6 & – \\
+23 & 4, 6, 9, 12 & 4: múltiplos de 3 & 12: PG de razão 3/2 \\
+24 & 3, 6, 10, 12 & 12: triangulares & 3: compostos; 10: múltiplos de 3 \\
+25 & 5, 12, 19, 25 & 25: PA de razão 7 & – \\
+26 & 1/2, 2/4, 3/6, 2/5 & 2/5: frações equivalentes & não testada \\
+27 & 11, 31, 41, 81 & 81: primos & – \\
+28 & 22, 33, 121, 222 & 121: algarismos iguais & 222: múltiplos de 11 \\
+29 & 1, 8, 20, 64 & 20: cubos & 1: compostos; 64: Harshad \\
+30 & 1/2; 0,5; 5; 50\% & 5: formas de um meio & não testada \\
+31 & 1, 3, 6, 7 & 7: triangulares; 6: Mersenne & – \\
+32 & 1, 111, 100, 1000 & 111: potências de 10 & 1: compostos; 1000: resto 1 na divisão por 11 \\
+\bottomrule
+\end{longtable}
+{\small\color{cinza} PA = progressão aritmética; PG = progressão geométrica. Após os dois-pontos, indica-se a propriedade dos outros três números. Nos múltiplos e restos, consideraram-se divisores maiores que 2; nas progressões, termos consecutivos em ordem crescente; nas potências, admitiu-se expoente zero; números de um algarismo contam como palíndromos e como números de Harshad. As cartas 26 e 30 (números racionais) não foram testadas pelo programa.}
+\end{document}
