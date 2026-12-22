@@ -2,7 +2,7 @@
 
 Numerix é um jogo de tabuleiro sobre padrões numéricos inspirado no livro *O diabo dos números*, de Hans Magnus Enzensberger. Em cada rodada, o jogador recebe uma carta com quatro números, aponta o intruso e justifica o padrão que reúne os outros três. Só avança no tabuleiro quem justifica. Dizer que os números são pares ou ímpares não vale como justificativa.
 
-O jogo foi criado em 2026 em um projeto do Programa de Iniciação Científica Júnior (PIC Jr) da Fapes/Sedu, com estudantes bolsistas de uma escola pública estadual do Espírito Santo. É indicado para os Anos Finais do Ensino Fundamental, para 2 a 6 jogadores a partir de 10 anos. Cada partida cabe em uma aula de 50 minutos.
+O jogo foi criado em 2026 em um projeto do Programa de Iniciação Científica Júnior (PIC Jr) da Fapes/Sedu, no Espírito Santo. É indicado para os Anos Finais do Ensino Fundamental, para 2 a 6 jogadores a partir de 10 anos. Cada partida cabe em uma aula de 50 minutos.
 
 Os materiais acompanham um artigo que analisa a matemática das cartas, atualmente em avaliação. A referência completa será incluída aqui após a publicação.
 
@@ -33,7 +33,6 @@ A análise apresentada no artigo mostrou que 20 das 30 cartas formadas por núme
 - Coordenação: Mateus Mendes Magela (Ifes, Campus Cariacica)
 - Tutoria: Viviana Carla Lucas (Sedu-ES)
 - Cartas: Tulio Koneçny (matematicaeparatodos.com)
-- Criação e testes: cinco estudantes bolsistas do PIC Jr 2026
 - Apoio: Fapes e Sedu-ES (Edital Fapes nº 17/2025, PIC Jr 2026)
 
 ## Licença
