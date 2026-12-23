@@ -37,7 +37,9 @@ A análise apresentada no artigo mostrou que 20 das 30 cartas formadas por núme
 
 ## Licença
 
-Licença em definição pelos autores. Este material educacional é gratuito, e a sua venda é proibida.
+Este material está licenciado sob a licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br
+
+Ele pode ser impresso, copiado, adaptado e distribuído gratuitamente, desde que sejam dados os créditos e que as adaptações usem a mesma licença. A venda é proibida.
 
 ## Como citar
 
